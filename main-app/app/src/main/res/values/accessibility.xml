@@ -1,0 +1,4 @@
+<resources>
+    <string name="accessibility_label">Pacemaker app blocking</string>
+    <string name="accessibility_description">During a shower or workout lock, Pacemaker returns you to the lock screen if you switch apps. It checks the active app identifier. It never reads or stores screen text or typed input. Calls, emergency calls and system screens remain available. Turn off this service or restart your phone to exit the lock.</string>
+</resources>

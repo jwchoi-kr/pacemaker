@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Pacemaker</string>
+    <color name="accent">#365CCA</color>
+<string name="departure_beacon_status">Beacon: %1$s</string></resources>
